@@ -15,4 +15,9 @@ add_executable(teste2 programArguments/programArguments.c
         Functions/TicTacToe.c
         Strings/Challenge1.c
         Strings/Challenge2.c
+        pointers/Declaration.c
+        pointers/SquareNumber.c
+        pointers/StringCounter.c
+        pointers/DynamicAllocation.c
+        pointers/DynamicAllocation.c
 )

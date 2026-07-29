@@ -1,0 +1,4 @@
+Meu nome é João Prado
+Sou programador em c/c++
+quero trabalhar com software embarcado
+e sou casado com a Thais

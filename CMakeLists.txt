@@ -23,4 +23,7 @@ add_executable(teste2 programArguments/programArguments.c
         Struct/Exercise1.c
         Struct/PointersToStructs.c
         Struct/Challenge2.c
+        FileManipulation/CountLineInFile.c
+        FileManipulation/FileReader.c
+        FileManipulation/FilePosition.c
 )
